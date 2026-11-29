@@ -1,7 +1,7 @@
 # Hi 👋, i`m nospighost
 
 <p align="center">
-  My focus is on Java development. In this area, I primarily program Minecraft plugins<br>
+  My focus is on Java development. In this area, I primarily program Minecraft plugins.<br>
 </p>
 
 ## 📖 Languages
