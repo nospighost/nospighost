@@ -23,7 +23,7 @@
 ## ℹ️ Statistics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=nospighost&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=nospighost&theme=dark&disable_animations=true&hide_border=true&date_format=j%20M%5B%20Y%5D"/>
 </p>
 
 <p align="center">
